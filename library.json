@@ -1,0 +1,138 @@
+{
+  "_howToEdit": [
+    "This file fills the study shelf. Change it, save it beside the library, and reload the page.",
+    "A lecture needs a title, a topic (one of the topic ids below), and an embed: the address inside src=\"...\" in Stream's embed code.",
+    "Topics give lectures their leather. Colours are written like #2f5a3a.",
+    "Books hold text. Each new line in a text starts a new paragraph; words between *stars* are set in italics.",
+    "Room switches bring the skeleton, the white coat and the anatomical plate into the room (true) or leave them out (false)."
+  ],
+  "room": {
+    "skeleton": true,
+    "whiteCoat": true,
+    "anatomyPlate": true
+  },
+  "signIn": "If the lecture asks you to sign in, use your UPMC account.",
+  "topics": [
+    {
+      "id": "infectious",
+      "name": "Infectious Disease",
+      "leather": "#2f5a3a"
+    },
+    {
+      "id": "cardiology",
+      "name": "Cardiology",
+      "leather": "#6b1f1c"
+    },
+    {
+      "id": "pulmonary",
+      "name": "Pulmonary Medicine",
+      "leather": "#2b3f5c"
+    },
+    {
+      "id": "endocrine",
+      "name": "Endocrinology and Metabolism",
+      "leather": "#7a5a22"
+    },
+    {
+      "id": "neurology",
+      "name": "Neurology",
+      "leather": "#4a2a48"
+    },
+    {
+      "id": "mental",
+      "name": "Mental Health",
+      "leather": "#2c2c58"
+    },
+    {
+      "id": "womens",
+      "name": "Women’s Health",
+      "leather": "#7a3a46"
+    },
+    {
+      "id": "geriatrics",
+      "name": "Geriatrics",
+      "leather": "#5a3e2a"
+    },
+    {
+      "id": "prevention",
+      "name": "Prevention and Screening",
+      "leather": "#1f4a4a"
+    },
+    {
+      "id": "practice",
+      "name": "Practice and Ethics",
+      "leather": "#1c1c1c"
+    }
+  ],
+  "lectures": [
+    {
+      "title": "STD Update for the Clinician",
+      "topic": "infectious",
+      "series": "Primary Care Educational Session",
+      "date": "2026-11-18",
+      "embed": "https://upmchs.sharepoint.com/sites/CMIRFPProviderEducationSeries/_layouts/15/embed.aspx?UniqueId=dcd650db-b8b2-4f1d-a26e-0d4f2ca960c6&embed=%7B%22ust%22%3Afalse%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create",
+      "link": "https://upmchs.sharepoint.com/:v:/s/CMIRFPProviderEducationSeries/IQDbUNbcsrgdT6JuDU8sqWDGAX475l7YvUPdL87pAZ6UK8c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=fvGhfm"
+    }
+  ],
+  "books": [
+    {
+      "title": "The Anatomy of Melancholy",
+      "author": "Robert Burton",
+      "year": "1621",
+      "kind": "reflections",
+      "leather": "#3e1612",
+      "about": "From the preface: Democritus in his garden at Abdera",
+      "source": "https://www.gutenberg.org/ebooks/10800",
+      "chapters": [
+        {
+          "title": "Democritus Junior to the Reader",
+          "text": "*From the preface, “Democritus Junior to the Reader,” in the Project Gutenberg edition. The passage begins partway through Burton’s account of the world’s news.*\n*I write of melancholy by being busy to avoid melancholy.*\nToday we hear of new lords and officers created, tomorrow of some great men deposed, and then again of fresh honours conferred; one is let loose, another imprisoned; one purchaseth, another breaketh: he thrives, his neighbour turns bankrupt; now plenty, then again dearth and famine; one runs, another rides, wrangles, laughs, weeps, &c. This I daily hear, and such like, both private and public news, amidst the gallantry and misery of the world; jollity, pride, perplexities and cares, simplicity and villainy; subtlety, knavery, candour and integrity, mutually mixed and offering themselves; I rub on *privus privatus*; as I have still lived, so I now continue, *statu quo prius*, left to a solitary life, and mine own domestic discontents: saving that sometimes, *ne quid mentiar*, as Diogenes went into the city, and Democritus to the haven to see fashions, I did for my recreation now and then walk abroad, look into the world, and could not choose but make some little observation, *non tam sagax observator ac simplex recitator*, not as they did, to scoff or laugh at all, but with a mixed passion.\n“Bilem saepe, jocum vestri movere tumultus.”\n“Ye wretched mimics, whose fond heats have been,\nHow oft! the objects of my mirth and spleen.”\nI did sometime laugh and scoff with Lucian, and satirically tax with Menippus, lament with Heraclitus, sometimes again I was *petulanti splene chachinno*, and then again, *urere bilis jecur*, I was much moved to see that abuse which I could not mend. In which passion howsoever I may sympathise with him or them, ’tis for no such respect I shroud myself under his name; but either in an unknown habit to assume a little more liberty and freedom of speech, or if you will needs know, for that reason and only respect which Hippocrates relates at large in his Epistle to Damegetus, wherein he doth express, how coming to visit him one day, he found Democritus in his garden at Abdera, in the suburbs, under a shady bower, with a book on his knees, busy at his study, sometimes writing, sometimes walking. The subject of his book was melancholy and madness; about him lay the carcases of many several beasts, newly by him cut up and anatomised; not that he did contemn God’s creatures, as he told Hippocrates, but to find out the seat of this *atra bilis*, or melancholy, whence it proceeds, and how it was engendered in men’s bodies, to the intent he might better cure it in himself, and by his writings and observation teach others how to prevent and avoid it. Which good intent of his, Hippocrates highly commended: Democritus Junior is therefore bold to imitate, and because he left it imperfect, and it is now lost, *quasi succenturiator Democriti*, to revive again, prosecute, and finish in this treatise."
+        }
+      ]
+    },
+    {
+      "title": "On Mediate Auscultation",
+      "author": "R. T. H. Laennec, translated by John Forbes",
+      "year": "1819",
+      "kind": "reflections",
+      "leather": "#1c2438",
+      "about": "The day in 1816 he rolled a quire of paper into a cylinder",
+      "chapters": [
+        {
+          "title": "The Cylinder",
+          "text": "*From the treatise, in John Forbes’s English translation: the day the stethoscope was born, at the Necker Hospital in Paris.*\nIn 1816, I was consulted by a young woman laboring under general symptoms of diseased heart, and in whose case percussion and the application of the hand were of little avail on account of the great degree of fatness. The other method just mentioned [direct auscultation] being rendered inadmissible by the age and sex of the patient, I happened to recollect a simple and well-known fact in acoustics, … the great distinctness with which we hear the scratch of a pin at one end of a piece of wood on applying our ear to the other. Immediately, on this suggestion, I rolled a quire of paper into a kind of cylinder and applied one end of it to the region of the heart and the other to my ear, and was not a little surprised and pleased to find that I could thereby perceive the action of the heart in a manner much more clear and distinct than I had ever been able to do by the immediate application of my ear.\n❦\n*Laennec called his instrument simply the cylinder. Dying of consumption in 1826, he left his own to his nephew, and called it the greatest legacy of his life.*"
+        }
+      ]
+    },
+    {
+      "title": "Aphorisms",
+      "author": "Hippocrates, translated by Francis Adams",
+      "year": "c. 400 BC",
+      "kind": "reflections",
+      "leather": "#5a3a28",
+      "about": "Section I, the first eleven aphorisms",
+      "source": "https://classics.mit.edu/Hippocrates/aphorisms.1.i.html",
+      "chapters": [
+        {
+          "title": "Section I",
+          "text": "1. Life is short, and Art long; the crisis fleeting; experience perilous, and decision difficult. The physician must not only be prepared to do what is right himself, but also to make the patient, the attendants, and externals cooperate.\n2. In disorders of the bowels and vomitings, occurring spontaneously, if the matters purged be such as ought to be purged, they do good, and are well borne; but if not, the contrary. And so artificial evacuations, if they consist of such matters as should be evacuated, do good, and are well borne; but if not, the contrary. One, then, ought to look to the country, the season, the age, and the diseases in which they are proper or not.\n3. In the athletae, embonpoint, if carried to its utmost limit, is dangerous, for they cannot remain in the same state nor be stationary; and since, then, they can neither remain stationary nor improve, it only remains for them to get worse; for these reasons the embonpoint should be reduced without delay, that the body may again have a commencement of reparation. Neither should the evacuations, in their case, be carried to an extreme, for this also is dangerous, but only to such a point as the person's constitution can endure. In like manner, medicinal evacuations, if carried to an extreme, are dangerous; and again, a restorative course, if in the extreme, is dangerous.\n4. A slender restricted diet is always dangerous in chronic diseases, and also in acute diseases, where it is not requisite. And again, a diet brought to the extreme point of attenuation is dangerous; and repletion, when in the extreme, is also dangerous.\n5. In a restricted diet, patients who transgress are thereby more hurt (than in any other?); for every such transgression, whatever it may be, is followed by greater consequences than in a diet somewhat more generous. On this account, a very slender, regulated, and restricted diet is dangerous to persons in health, because they bear transgressions of it more difficultly. For this reason, a slender and restricted diet is generally more dangerous than one a little more liberal.\n6. For extreme diseases, extreme methods of cure, as to restriction, are most suitable.\n7. When the disease is very acute, it is attended with extremely severe symptoms in its first stage; and therefore an extremely attenuating diet must be used. When this is not the case, but it is allowable to give a more generous diet, we may depart as far from the severity of regimen as the disease, by its mildness, is removed from the extreme.\n8. When the disease is at its height, it will then be necessary to use the most slender diet.\n9. We must form a particular judgment of the patient, whether he will support the diet until the acme of the disease, and whether he will sink previously and not support the diet, or the disease will give way previously, and become less acute.\n10. In those cases, then, which attain their acme speedily, a restricted diet should be enjoined at first; but in those cases which reach their acme later, we must retrench at that period or a little before it; but previously we must allow a more generous diet to support the patient.\n11. We must retrench during paroxysms, for to exhibit food would be injurious. And in all diseases having periodical paroxysms, we must restrict during the paroxysms."
+        }
+      ]
+    },
+    {
+      "title": "Aequanimitas",
+      "author": "William Osler",
+      "year": "1889",
+      "kind": "reflections",
+      "leather": "#24321f",
+      "about": "Passages from the valedictory address of May 1, 1889",
+      "source": "https://archive.org/download/b28711063/b28711063.pdf",
+      "chapters": [
+        {
+          "title": "Aequanimitas",
+          "text": "*Passages from the valedictory address given at the University of Pennsylvania on May 1, 1889, which became the first essay in* Aequanimitas, with Other Addresses *(1904).*\nIn the first place, in the physician or surgeon no quality takes rank with imperturbability, and I propose for a few minutes to direct your attention to this essential bodily virtue.\nImperturbability means coolness and presence of mind under all circumstances, calmness amid storm, clearness of judgment in moments of grave peril, immobility, impassiveness, or, to use an old and expressive word, phlegm.\n❦\nLet me recall to your minds an incident related of that best of men and wisest of rulers, Antoninus Pius, who, as he lay dying, in his home at Lorium in Etruria, summed up the philosophy of life in the watchword, Aequanimitas.\n❦\nIt must needs be that offences of this kind come; expect them, and do not be vexed.\n❦\n… you may, in the growing winters, glean a little of that wisdom which is pure, peaceable, gentle, full of mercy and good fruits, without partiality and without hypocrisy."
+        }
+      ]
+    }
+  ]
+}
